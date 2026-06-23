@@ -1,26 +1,26 @@
+cat << 'EOF' > index.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zapier Workflow Project Backup</title>
+    <title>Zapier Project Deployer</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: #f9f9f9; padding: 40px; color: #333; }
-        .card { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-top: 5px solid #ff4f00; }
-        h1 { color: #ff4f00; margin-top: 0; }
-        .meta { font-family: monospace; background: #eee; padding: 8px; border-radius: 4px; display: inline-block; font-size: 14px; }
-        .steps { margin-top: 20px; line-height: 1.6; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: #f4f6f8; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+        .deploy-card { background: white; padding: 40px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); text-align: center; max-width: 450px; border-top: 6px solid #ff4f00; }
+        h1 { color: #222; margin-bottom: 8px; font-size: 24px; }
+        p { color: #666; font-size: 15px; line-height: 1.5; margin-bottom: 28px; }
+        .btn { display: inline-block; background-color: #ff4f00; color: white; text-decoration: none; padding: 14px 32px; font-weight: bold; border-radius: 8px; transition: transform 0.2s, background-color 0.2s; box-shadow: 0 4px 12px rgba(255, 79, 0, 0.3); }
+        .btn:hover { background-color: #e04400; transform: translateY(-2px); }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>⚡ Zapier Workflow Project</h1>
-        <p><strong>Zap ID:</strong> <span class="meta">369213992</span></p>
-        <hr>
-        <div class="steps">
-            <h3>Workflow Description:</h3>
-            <p>This repository serves as the official version-controlled backup of my production Zapier automation pipeline.</p>
-        </div>
+    <div class="deploy-card">
+        <h1>⚡ Launch Zapier Project</h1>
+        <p>This repository hosts the automation blueprint for Production Zap 369213992. Click below to instantly deploy this workflow straight into your own Zapier account.</p>
+        <!-- REPLACE THE URL BELOW WITH YOUR COPIED ZAPIER SHARE LINK -->
+        <a href="https://zapier.com/editor/369213992/published" target="_blank" class="btn">Use This Automation Workflow</a>
     </div>
 </body>
 </html>
+EOF
